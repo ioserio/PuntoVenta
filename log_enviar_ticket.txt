@@ -1,0 +1,2 @@
+[2025-08-14 10:55:59] Fatal: syntax error, unexpected token "\" in C:\xampp\htdocs\Hi_2.3\lib\ticket_pdf.php:56
+[2025-08-14 10:56:04] Fatal: syntax error, unexpected token "\" in C:\xampp\htdocs\Hi_2.3\lib\ticket_pdf.php:56

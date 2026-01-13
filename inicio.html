@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bienvenido a RikFlex - Gestión de Distribución y Ventas</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      background: linear-gradient(135deg, #e0e7ff 0%, #f8fafc 100%);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .hero {
+      background: linear-gradient(90deg, #0d6efd 60%, #6c63ff 100%);
+      color: white;
+      padding: 60px 0 40px 0;
+      text-align: center;
+      border-radius: 0 0 2rem 2rem;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    }
+    .hero h1 {
+      font-size: 2.8rem;
+      font-weight: bold;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.3rem;
+      margin-bottom: 2rem;
+    }
+    .features {
+      margin-top: 40px;
+      margin-bottom: 40px;
+    }
+    .feature-icon {
+      font-size: 2.5rem;
+      color: #0d6efd;
+      margin-bottom: 1rem;
+    }
+    .cta-btn {
+      font-size: 1.2rem;
+      padding: 12px 32px;
+      border-radius: 2rem;
+      margin-top: 2rem;
+    }
+    .footer {
+      background: #0d6efd;
+      color: white;
+      text-align: center;
+      padding: 18px 0 10px 0;
+      margin-top: auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <h1><i class="fas fa-chart-line me-2"></i>RikFlex</h1>
+    <p>La solución integral para la gestión de ventas, inventarios y distribución.<br>Optimiza tu negocio con tecnología moderna y fácil de usar.</p>
+    <a href="login.html" class="btn btn-warning cta-btn shadow"><i class="fas fa-sign-in-alt me-2"></i>Probar Demo</a>
+  </div>
+
+  <div class="container features">
+    <div class="row text-center">
+      <div class="col-md-4 mb-4">
+        <div class="feature-icon"><i class="fas fa-box"></i></div>
+        <h5>Inventario Inteligente</h5>
+        <p>Controla tu stock en tiempo real, realiza inventarios y gestiona productos fácilmente.</p>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="feature-icon"><i class="fas fa-truck"></i></div>
+        <h5>Distribución Eficiente</h5>
+        <p>Asigna rutas, gestiona camiones y consolida entregas para una logística sin errores.</p>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="feature-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+        <h5>Ventas y Facturación</h5>
+        <p>Registra pedidos, factura en lote y obtén reportes detallados de ventas y cobranzas.</p>
+      </div>
+    </div>
+    <div class="row text-center mt-4">
+      <div class="col-md-4 mb-4">
+        <div class="feature-icon"><i class="fas fa-users"></i></div>
+        <h5>Gestión de Clientes y Vendedores</h5>
+        <p>Administra tu cartera de clientes y vendedores con facilidad y seguridad.</p>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="feature-icon"><i class="fas fa-chart-bar"></i></div>
+        <h5>Reportes Visuales</h5>
+        <p>Visualiza métricas clave y toma decisiones informadas con gráficos y reportes.</p>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="feature-icon"><i class="fas fa-lock"></i></div>
+        <h5>Seguridad y Control</h5>
+        <p>Acceso seguro, perfiles de usuario y registro de actividades para tu tranquilidad.</p>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Carrusel tipo slider horizontal de logos de clientes -->
+  <div class="container mb-5">
+    <h4 class="text-center mb-4 mt-5">Nuestros clientes</h4>
+    <div class="clientes-slider-wrap">
+      <div class="clientes-slider" id="clientesSlider">
+        <div class="logo-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Microsoft"></div>
+        <div class="logo-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a6/Logo_NIKE.svg" alt="Nike"></div>
+        <div class="logo-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google"></div>
+        <div class="logo-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" alt="IBM"></div>
+        <div class="logo-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Unilever.svg" alt="Unilever"></div>
+        <div class="logo-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Coca-Cola_logo.svg" alt="Coca-Cola"></div>
+        <div class="logo-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Pepsi_logo_2014.svg" alt="Pepsi"></div>
+        <div class="logo-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Procter_%26_Gamble_logo.svg" alt="P&G"></div>
+        <div class="logo-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Adidas_logo.svg" alt="Adidas"></div>
+        <!-- Duplicar logos para efecto infinito -->
+        <div class="logo-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Microsoft"></div>
+        <div class="logo-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a6/Logo_NIKE.svg" alt="Nike"></div>
+        <div class="logo-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google"></div>
+        <div class="logo-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" alt="IBM"></div>
+        <div class="logo-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Unilever.svg" alt="Unilever"></div>
+        <div class="logo-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Coca-Cola_logo.svg" alt="Coca-Cola"></div>
+        <div class="logo-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Pepsi_logo_2014.svg" alt="Pepsi"></div>
+        <div class="logo-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Procter_%26_Gamble_logo.svg" alt="P&G"></div>
+        <div class="logo-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Adidas_logo.svg" alt="Adidas"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div>RikFlex &copy; 2025 &mdash; Soluciones para tu negocio</div>
+    <div style="font-size:0.9rem;">Desarrollado por tu equipo de confianza</div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    .clientes-slider-wrap {
+      overflow: hidden;
+      width: 100%;
+      max-width: 700px;
+      margin: 0 auto;
+      position: relative;
+    }
+    .clientes-slider {
+      display: flex;
+      align-items: center;
+      animation: scroll-logos 12s linear infinite;
+      will-change: transform;
+    }
+    @keyframes scroll-logos {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .logo-slide {
+      min-width: 180px;
+      max-width: 220px;
+      flex: 0 0 220px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0.8;
+      transition: opacity 0.3s;
+    }
+    .logo-slide img {
+      height: 60px;
+      max-width: 180px;
+      object-fit: contain;
+      filter: grayscale(0.2);
+      transition: filter 0.3s;
+    }
+    .clientes-slider-wrap::before,
+    .clientes-slider-wrap::after {
+      content: '';
+      position: absolute;
+      top: 0; bottom: 0;
+      width: 60px;
+      z-index: 2;
+      pointer-events: none;
+    }
+    .clientes-slider-wrap::before {
+      left: 0;
+      background: linear-gradient(to right, #fff 60%, transparent 100%);
+    }
+    .clientes-slider-wrap::after {
+      right: 0;
+      background: linear-gradient(to left, #fff 60%, transparent 100%);
+    }
+  </style>
+</body>
+</html>
